@@ -1,4 +1,4 @@
 Welcome to the Solid-Rascal wiki!
 
-# Releases
-https://www.dropbox.com/sh/ub01l5i4vreq6r3/AAAHtNO8dKcFRwqoe7VOnHAUa?dl=0
+# Releases (Dev build)
+https://www.dropbox.com/s/m2qw1jusyxhtj5n/Solid%20Rascal%20Dev%20Build.rar?dl=0
